@@ -48,7 +48,7 @@ Imagine you're done going through all the cards and recall the first location se
 - In the lovable category / suit = Hearts.
 - Card = 8 of Hearts.
 
-**<p align="center">So the cards hidden in the sentence is:</p>**
+**<p align="center">So the cards hidden in this location sentence are:</p>**
 
 <p align="center">
 <img width="100" src="https://github.com/RonniKahalani/CardMemoryTrainer/blob/main/svg/cards/6_of_clubs.svg">
