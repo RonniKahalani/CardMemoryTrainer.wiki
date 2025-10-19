@@ -52,7 +52,7 @@ Imagine you're done going through all the cards and recall the first location se
 Memory Palace Example
 Here is an example of locations in the default memory palace, travelling a route from your parking lot, through the house, and ending at the moon.
 
-## 1. Parking Lot - Surviving the Workday Gauntlet
+<h2> 1. Parking Lot - Surviving the Workday Gauntlet</h2>
 * Coming home from work, it’s like you’ve battled through traffic and office chaos to finally park your chariot.
 2. Front Door - Storming the Castle Gates
 * Entering the house feels like a triumphant hero bursting into their fortress.
