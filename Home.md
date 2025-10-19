@@ -5,4 +5,9 @@ randomly shuffled deck of cards, memorize and recall the cards in chronological 
 <sup>
 Click image to view YouTube of this Memory Championship.</sup>
 
-Check out the other wiki pages in the navigator.
+# You can do it too!
+The hardest part of acquiring this skill is the lack of self-confidence. Most brains are capable of mastering this skill, but their human don't believe they can do it.
+
+You just need to get acquainted with the PAO Matrix and train your Quiz and Memory Palace skills.
+
+Check out the other wiki pages. Enjoy.
