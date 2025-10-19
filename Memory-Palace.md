@@ -1,18 +1,20 @@
-The Memory Palace interface helps you train and navigate your memory palace, which holds 52 cards, in 17 locations, each holding the next 3 cards, with one last card left.
+The Memory Palace interface helps you train and navigate your memory palace, which holds 52 cards, spread over 17 locations, each holding the next 3 cards, which leaves one last card left, which we can ignore, because we don't need to remember it.
 
 <img style="width:100%" src="https://github.com/RonniKahalani/CardMemoryTrainer/raw/main/img/home/memory-palace.png" alt="Memory Palace">
 
-Each memory palace location (loci) defines a weird memorable sentence, from its three cards, that you should visualize
-in your mind.
+# Structure of a location (Loci)
+Each memory palace location (loci) defines a weird memorable sentence, constructed from its three cards.
 
 The location sentence is created by combining the different PAO values from its three cards:<br>
 
 Example:<br>
-* Card 1: Person value = Lady Gaga<br>
-* Card 2: Action value = karate kicks<br>
-* Card 3: Object value = child<br>
+* Person value from card #1 = Lady Gaga
+* Action value from card #2 = karate kicks
+* Object value from card #3 = child
 
-Giving the sentence: "Lady Gaga karate kicks child".
+Giving the sentence: **"Lady Gaga karate kicks child"**.
+
+Now you want to spend a few seconds to try to create a funny, vulgar, memorable mental visualization, in your mind, based upon the scene that the sentence describes.
 
 # The thought process
 
