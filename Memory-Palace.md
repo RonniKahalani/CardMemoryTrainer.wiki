@@ -47,3 +47,42 @@ Imagine you're done going through all the cards and recall the first location se
 - Card = 8 of Hearts.
 
 <p align="center">So the result = (9 of Clubs), (4 of Spades) and (8 of Hearts).</p>
+
+# Memory Palace Example
+Memory Palace Example
+Here is an example of locations in the default memory palace, travelling a route from your parking lot, through the house, and ending at the moon.
+
+## 1. Parking Lot - Surviving the Workday Gauntlet
+* Coming home from work, it’s like you’ve battled through traffic and office chaos to finally park your chariot.
+2. Front Door - Storming the Castle Gates
+* Entering the house feels like a triumphant hero bursting into their fortress.
+3. Hall - Ditch the Work Armor
+* Shedding your jacket and shoes is like peeling off a knight’s clunky armor after a long quest.
+4. Kitchen - Crafting a Sandwich Masterpiece
+* Making a sandwich becomes an epic culinary art session, like you’re a chef on a cooking show.
+5. Living Room - Swoon Your Sweetheart
+* Greeting your partner with a hug and kiss with worthy moment of dramatic affection.
+6. Patio - Chase the Breeze
+* Going for fresh air sounds like you’re a poet dramatically seeking inspiration from the wind.
+7. Garden - Snack on Fancy Roses
+* Nibbling roses is reimagined as munching on nature’s snootiest snack, like a quirky gourmet.
+8. Stairway - Ascend to Cozy Glory
+* Going upstairs is now a grand climb to the land of relaxation and sweatpants.
+9. Master Bedroom - Swap Suit for Snuggly Slob Mode
+* Changing clothes becomes a gleeful transformation into the ultimate comfort creature.
+10. Nursery - Sneak a Peek at the Tiny Overlord
+* Checking on the baby is like spying on a pint-sized dictator plotting world domination.
+11. Kids Bedroom - High-Five the Gamer Gremlins
+* Greeting your teens is now a chaotic, fist-bumping encounter with joystick-obsessed mini-beasts.
+12. Bathroom - Polish the Human Shine
+* Freshening up is like buffing a statue to restore your glorious sparkle.
+13. Attic - Hunt for Nostalgic Treasure
+* Looking for family albums becomes a dusty Indiana Jones-style quest, with creepy roof noises as the villain.
+14. Roof - Sleuth the Skyline Shenanigans
+* Investigating the roof is now a detective mission to uncover rooftop mysteries.
+15. Chimney - Spy the Chimney Squatter
+* Watching something on the chimney feels like catching a shady pigeon or squirrel loitering suspiciously.
+16. Sky - Blast Off to Cloud City
+* Taking off into the sky is a superhero-style launch into the heavens.
+17. Moon - Lunar Road Trip
+* Going to the moon is like flooring it in a cosmic convertible, aiming for the ultimate destination.
