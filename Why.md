@@ -21,8 +21,8 @@ I would guess that you can master this technique, in about a few weeks, if you p
 
 # Why did this app come to life?
 
-Many years ago I read a few memory technique books, like 
-* [Moonwalking with Einstein](http://www.amazon.com/Moonwalking-Einstein-Science-Remembering-Everything/dp/0143120530/ref=sr_1_1?s=books&ie=UTF8&qid=1470807930&sr=1-1&keywords=Moonwalking+with+Einstein)](http://www.amazon.com/Moonwalking-Einstein-Science-Remembering-Everything/dp/0143120530/ref=sr_1_1?s=books&ie=UTF8&qid=1470807930&sr=1-1&keywords=Moonwalking+with+Einstein) by Joshua Foer.
+Many years ago I read a few memory technique books, and this one caught my attention: 
+* [Moonwalking with Einstein](http://www.amazon.com/Moonwalking-Einstein-Science-Remembering-Everything/dp/0143120530/ref=sr_1_1?s=books&ie=UTF8&qid=1470807930&sr=1-1&keywords=Moonwalking+with+Einstein) by Joshua Foer.
 
 I remember one of my first reflections was, why didn't I learn this i school?
 So I played with the techniques and as a software craftsman I had to make a prototype for a training tool, because I needed a radomize quiz that could help me train the card memory part and memory palace to mentally navigate and validate my palace.
