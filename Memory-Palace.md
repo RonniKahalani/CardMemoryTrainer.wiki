@@ -40,7 +40,7 @@ Imagine you're done going through all the cards and recall the first location se
 - In the weird category / suit = Spades.
 - Card = 4 of Spades.
 
-***Third card (child):***
+**Third card (child):**
 
 - You recall the beauty Pamela Anderson who saves a drowning child.
 - A brain/beauty = matrix columns (7, 8).
