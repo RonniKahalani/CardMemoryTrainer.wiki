@@ -30,7 +30,7 @@ Imagine you're done going through all the cards and recall the first location se
 - In the crazy group / suit = Clubs.
 - Card = 6 of Clubs.
 
-### Second card (karate kicks):
+**Second card (karate kicks):**
 
 - You recall movie star character Lara Croft karate kicking an ancient tomb.
 - A movie star = matrix columns (3, 4).
@@ -38,7 +38,7 @@ Imagine you're done going through all the cards and recall the first location se
 - In the weird category / suit = Spades.
 - Card = 4 of Spades.
 
-### Third card (child):
+***Third card (child):***
 
 - You recall the beauty Pamela Anderson who saves a drowning child.
 - A brain/beauty = matrix columns (7, 8).
