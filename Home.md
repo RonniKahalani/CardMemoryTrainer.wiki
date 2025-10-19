@@ -13,5 +13,5 @@ chronologically.
 * [Why?](https://github.com/RonniKahalani/CardMemoryTrainer/wiki/Why)
 * [PAO Matrix](https://github.com/RonniKahalani/CardMemoryTrainer/wiki/PAO-Matrix)
 * [Quiz](https://github.com/RonniKahalani/CardMemoryTrainer/wiki/Quiz)
-* [Memory Palace]()
+* [Memory Palace](https://github.com/RonniKahalani/CardMemoryTrainer/wiki/Memory-Palace)
 
