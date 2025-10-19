@@ -1,0 +1,1 @@
+Free code use under the open-source software MIT license. Enjoy.
