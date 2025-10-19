@@ -52,24 +52,30 @@ Imagine you're done going through all the cards and recall the first location se
 Memory Palace Example
 Here is an example of locations in the default memory palace, travelling a route from your parking lot, through the house, and ending at the moon.
 
-<h2> 1. Parking Lot - Surviving the Workday Gauntlet</h2>
+**#1. Parking Lot - Surviving the Workday Gauntlet**
+
 * Coming home from work, it’s like you’ve battled through traffic and office chaos to finally park your chariot.
-2. Front Door - Storming the Castle Gates
+
+**#2. Front Door - Storming the Castle Gates**
+
 * Entering the house feels like a triumphant hero bursting into their fortress.
-3. Hall - Ditch the Work Armor
+
+**#3. Hall - Ditch the Work Armor**
+
 * Shedding your jacket and shoes is like peeling off a knight’s clunky armor after a long quest.
-4. Kitchen - Crafting a Sandwich Masterpiece
-* Making a sandwich becomes an epic culinary art session, like you’re a chef on a cooking show.
-5. Living Room - Swoon Your Sweetheart
-* Greeting your partner with a hug and kiss with worthy moment of dramatic affection.
-6. Patio - Chase the Breeze
-* Going for fresh air sounds like you’re a poet dramatically seeking inspiration from the wind.
-7. Garden - Snack on Fancy Roses
-* Nibbling roses is reimagined as munching on nature’s snootiest snack, like a quirky gourmet.
-8. Stairway - Ascend to Cozy Glory
-* Going upstairs is now a grand climb to the land of relaxation and sweatpants.
-9. Master Bedroom - Swap Suit for Snuggly Slob Mode
-* Changing clothes becomes a gleeful transformation into the ultimate comfort creature.
+
+**#4. Kitchen - Crafting a Sandwich Masterpiece**
+* Making a sandwich becomes an epic culinary art session, like you’re a chef on a cooking show.<br>
+**#5. Living Room - Swoon Your Sweetheart**
+* Greeting your partner with a hug and kiss with worthy moment of dramatic affection.<br>
+**#6. Patio - Chase the Breeze**
+* Going for fresh air sounds like you’re a poet dramatically seeking inspiration from the wind.<br>
+**#7. Garden - Snack on Fancy Roses**
+* Nibbling roses is reimagined as munching on nature’s snootiest snack, like a quirky gourmet.<br>
+**#8. Stairway - Ascend to Cozy Glory**
+* Going upstairs is now a grand climb to the land of relaxation and sweatpants.<br>
+**#9. Master Bedroom - Swap Suit for Snuggly Slob Mode**
+* Changing clothes becomes a gleeful transformation into the ultimate comfort creature.<br>
 10. Nursery - Sneak a Peek at the Tiny Overlord
 * Checking on the baby is like spying on a pint-sized dictator plotting world domination.
 11. Kids Bedroom - High-Five the Gamer Gremlins
