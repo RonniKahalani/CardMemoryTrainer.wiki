@@ -10,4 +10,8 @@ randomly shuffled deck of cards, memorize and recall the cards in chronological 
 This web app helps train this memory technique and will expand your capacity to memorize a full deck of cards,
 chronologically.
 
-* [text]()
+* [Why?](https://github.com/RonniKahalani/CardMemoryTrainer/wiki/Why)
+* [PAO Matrix]()
+* [Quiz]()
+* [Memory Palace]()
+
