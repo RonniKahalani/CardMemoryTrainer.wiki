@@ -7,12 +7,15 @@ But you have to be disciplined, persistent and focus on memorizing the cards PAO
 <a href="https://github.com/RonniKahalani/CardMemorytrainer/raw/main/img/home/matrix.jpg" target="_blank"><img style="width:100%" src="https://github.com/RonniKahalani/CardMemorytrainer/raw/main/img/home/matrix.jpg" alt="PAO Matrix"></a><sup>Click image to enlarge.</sup>
 
 # Matrix Structure
-There are several different pathway through the matrix:
+There are several different pathways through the matrix.
 
+You allways know if it's a male (odd) or female (even).
 | Card | Fact |
 |---|---|
 | Odd | Male |
 | Even | Female |
+
+Every person is paired in a professional category with another partner with the opposite sex, except for the religous Jack (11) cards.
 
 | Card | Category |
 |---|---|
@@ -29,6 +32,8 @@ There are several different pathway through the matrix:
 | Jack | Religious (male) |
 | Queen | Celebrity (female) |
 | King | Celebrity (male) |
+
+Every card suit represents a type of personality or public persona.
 
 | Suit | Category |
 |---|---|
