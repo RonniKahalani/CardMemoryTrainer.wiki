@@ -1,4 +1,4 @@
-# Card Memory Trainer
+# Card Memory Trainer Wiki
 
 <a href="https://www.youtube.com/watch?v=OApSOU7NIAw" target="_blank"><img src="https://github.com/RonniKahalani/CardMemorytrainer/raw/main/img/home/card-memory-trainer.png" alt="Click to view YouTube of Memory Championship"></a>
 <sup>
