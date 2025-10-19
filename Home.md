@@ -4,7 +4,7 @@
 <sup>
 Click image to view YouTube of this Memory Championship.</sup>
 
-This app helps you master memory techniques used by participants in the World Memory Championships, where they quickly browse through a
+This app helps you master memory techniques used by participants in the [World Memory Championships](https://www.worldmemorychampionships.com/), where they quickly browse through a
 randomly shuffled deck of cards, memorize and recall the cards in chronological order.
 
 This web app helps train this memory technique and will expand your capacity to memorize a full deck of cards,
