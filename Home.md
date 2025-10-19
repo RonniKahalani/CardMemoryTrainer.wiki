@@ -10,4 +10,6 @@ The hardest part of acquiring this skill is the lack of self-confidence. Most br
 
 You just need to get acquainted with the PAO Matrix and train your Quiz and Memory Palace skills.
 
+<img src="https://github.com/RonniKahalani/CardMemorytrainer/raw/main/img/home/card-memory-trainer-components.png" alt="Components">
+
 Check out the other wiki pages. Enjoy.
