@@ -7,14 +7,32 @@ But you have to be disciplined, persistent and focus on memorizing the cards PAO
 <a href="https://github.com/RonniKahalani/CardMemorytrainer/raw/main/img/home/matrix.jpg" target="_blank"><img style="width:100%" src="https://github.com/RonniKahalani/CardMemorytrainer/raw/main/img/home/matrix.jpg" alt="PAO Matrix"></a><sup>Click image to enlarge.</sup>
 
 # Matrix Structure
+There are several different pathway through the matrix:
+
 | Card | Fact |
-|...|...|
+|---|---|
 | Odd | Male |
 | Even | Female |
-| Ace & 2 | Athletes |
-| 3 & 4 | Movie stars |
-| 5 & 6 | Controversial |
-| 7 & 8 | Brain & Beauty |
-| 9 & 10 | Powerful |
-| Jack | Religious |
-| Queen & King | Celebrity |
+
+| Card | Category |
+|---|---|
+| Ace | Athlete (male) |
+| 2 | Athlete (female) |
+| 3 | Movie star (male) |
+| 4 | Movie star (female) |
+| 5 | Controversial (male) |
+| 6 | Controversial (female) |
+| 7 | Brain (male) |
+| 8 | Beauty (female) |
+| 9 | Powerful (male) |
+| 10 | Powerful (female) |
+| Jack | Religious (male) |
+| Queen | Celebrity (female) |
+| King | Celebrity (male) |
+
+| Suit | Category |
+|---|---|
+| Hearts | People who are likable |
+| Spades | People who makes you smile weirdly or wrinkle your nose |
+| Diamonds | People who likes bling and shiny luxury |
+| Clubs | People with an itch in the body or brain | 
