@@ -65,30 +65,44 @@ This example holds the locations in the default memory palace, which lays a rout
 * Shedding your jacket and shoes is like peeling off a knight’s clunky armor after a long quest.
 
 **#4. Kitchen - Crafting a Sandwich Masterpiece**
+
 * Making a sandwich becomes an epic culinary art session, like you’re a chef on a cooking show.<br>
+
 **#5. Living Room - Swoon Your Sweetheart**
 * Greeting your partner with a hug and kiss with worthy moment of dramatic affection.<br>
+
 **#6. Patio - Chase the Breeze**
 * Going for fresh air sounds like you’re a poet dramatically seeking inspiration from the wind.<br>
+
 **#7. Garden - Snack on Fancy Roses**
 * Nibbling roses is reimagined as munching on nature’s snootiest snack, like a quirky gourmet.<br>
+
 **#8. Stairway - Ascend to Cozy Glory**
 * Going upstairs is now a grand climb to the land of relaxation and sweatpants.<br>
+
 **#9. Master Bedroom - Swap Suit for Snuggly Slob Mode**
 * Changing clothes becomes a gleeful transformation into the ultimate comfort creature.<br>
+
 **# 10. Nursery - Sneak a Peek at the Tiny Overlord**
 * Checking on the baby is like spying on a pint-sized dictator plotting world domination.
+
 **#11. Kids Bedroom - High-Five the Gamer Gremlins**
 * Greeting your teens is now a chaotic, fist-bumping encounter with joystick-obsessed mini-beasts.
+
 **#12. Bathroom - Polish the Human Shine**
 * Freshening up is like buffing a statue to restore your glorious sparkle.
+
 **#13. Attic - Hunt for Nostalgic Treasure**
 * Looking for family albums becomes a dusty Indiana Jones-style quest, with creepy roof noises as the villain.
+
 **#14. Roof - Sleuth the Skyline Shenanigans**
 * Investigating the roof is now a detective mission to uncover rooftop mysteries.
+
 **#15. Chimney - Spy the Chimney Squatter**
 * Watching something on the chimney feels like catching a shady pigeon or squirrel loitering suspiciously.
+
 **#16. Sky - Blast Off to Cloud City**
 * Taking off into the sky is a superhero-style launch into the heavens.
+
 **#17. Moon - Lunar Road Trip**
 * Going to the moon is like flooring it in a cosmic convertible, aiming for the ultimate destination.
