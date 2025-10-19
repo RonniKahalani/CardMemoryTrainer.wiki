@@ -14,7 +14,7 @@ Example:<br>
 
 Giving the sentence: **"Lady Gaga karate kicks child"**.
 
-Now you want to spend a few seconds to try to create a funny, vulgar, memorable mental visualization, in your mind, based upon the scene that the sentence describes.
+Now you want to spend a few seconds to try to create a funny, vulgar, memorable mental visualization, in your mind, based upon the scene that the sentence describes...Take a mental snapshot of that visualization, and now you know the 3 cards, if you've been training with the Quiz and PAO Matrix. 
 
 # The thought process
 
