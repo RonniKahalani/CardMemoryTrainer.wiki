@@ -21,7 +21,7 @@ Now you want to spend a few seconds to try to create a funny, vulgar, memorable 
 Imagine you're done going through all the cards and recall the first location sentence like the one above:
 
 
-<p align="center">**Lady Gaga karate kicks child**</p>
+**<p align="center">Lady Gaga - karate kicks - child</p>**
 
 
 **First card (Lady Gaga):**
@@ -48,7 +48,7 @@ Imagine you're done going through all the cards and recall the first location se
 - In the lovable category / suit = Hearts.
 - Card = 8 of Hearts.
 
-<p align="center">**So the result = (9 of Clubs), (4 of Spades) and (8 of Hearts)**</p>
+**<p align="center">So the result = (9 of Clubs), (4 of Spades) and (8 of Hearts)</p>**
 
 # Memory Palace Example
 Memory Palace Example
