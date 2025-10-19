@@ -50,7 +50,7 @@ Imagine you're done going through all the cards and recall the first location se
 
 # Memory Palace Example
 Memory Palace Example
-Here is an example of locations in the default memory palace, travelling a route from your parking lot, through the house, and ending at the moon.
+This example holds the locations in the default memory palace, which lays a route from your parking lot, through the house, and ending at the moon.
 
 **#1. Parking Lot - Surviving the Workday Gauntlet**
 
@@ -76,19 +76,19 @@ Here is an example of locations in the default memory palace, travelling a route
 * Going upstairs is now a grand climb to the land of relaxation and sweatpants.<br>
 **#9. Master Bedroom - Swap Suit for Snuggly Slob Mode**
 * Changing clothes becomes a gleeful transformation into the ultimate comfort creature.<br>
-10. Nursery - Sneak a Peek at the Tiny Overlord
+**# 10. Nursery - Sneak a Peek at the Tiny Overlord**
 * Checking on the baby is like spying on a pint-sized dictator plotting world domination.
-11. Kids Bedroom - High-Five the Gamer Gremlins
+**#11. Kids Bedroom - High-Five the Gamer Gremlins**
 * Greeting your teens is now a chaotic, fist-bumping encounter with joystick-obsessed mini-beasts.
-12. Bathroom - Polish the Human Shine
+**#12. Bathroom - Polish the Human Shine**
 * Freshening up is like buffing a statue to restore your glorious sparkle.
-13. Attic - Hunt for Nostalgic Treasure
+**#13. Attic - Hunt for Nostalgic Treasure**
 * Looking for family albums becomes a dusty Indiana Jones-style quest, with creepy roof noises as the villain.
-14. Roof - Sleuth the Skyline Shenanigans
+**#14. Roof - Sleuth the Skyline Shenanigans**
 * Investigating the roof is now a detective mission to uncover rooftop mysteries.
-15. Chimney - Spy the Chimney Squatter
+**#15. Chimney - Spy the Chimney Squatter**
 * Watching something on the chimney feels like catching a shady pigeon or squirrel loitering suspiciously.
-16. Sky - Blast Off to Cloud City
+**#16. Sky - Blast Off to Cloud City**
 * Taking off into the sky is a superhero-style launch into the heavens.
-17. Moon - Lunar Road Trip
+**#17. Moon - Lunar Road Trip**
 * Going to the moon is like flooring it in a cosmic convertible, aiming for the ultimate destination.
