@@ -20,11 +20,11 @@ Now you want to spend a few seconds to try to create a funny, vulgar, memorable 
 
 Imagine you're done going through all the cards and recall the first location sentence like the one above:
 
-<div style="font-size: 20pt">
-<span style="color:#5A5A5A;">Lady Gaga</span> <span style="color:#FFC107">karate kicks</span> <span style="color:#0052CC">child</span>
-</div>
 
-**First card (Steve Jobs):**
+<p align="center">**Lady Gaga karate kicks child**</p>
+
+
+**First card (Lady Gaga):**
 
 - You recall Lady Gaga as being a controversial personality.
 - A controversial person = matrix columns (5, 6).
@@ -48,7 +48,7 @@ Imagine you're done going through all the cards and recall the first location se
 - In the lovable category / suit = Hearts.
 - Card = 8 of Hearts.
 
-<p align="center">So the result = (9 of Clubs), (4 of Spades) and (8 of Hearts).</p>
+<p align="center">**So the result = (9 of Clubs), (4 of Spades) and (8 of Hearts)**</p>
 
 # Memory Palace Example
 Memory Palace Example
