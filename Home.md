@@ -1,5 +1,3 @@
-# Card Memory Trainer Wiki
-
 This app helps you master memory techniques used by participants in the [World Memory Championships](https://www.worldmemorychampionships.com/), where they quickly browse through a
 randomly shuffled deck of cards, memorize and recall the cards in chronological order.
 
