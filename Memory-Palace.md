@@ -48,12 +48,15 @@ Imagine you're done going through all the cards and recall the first location se
 - In the lovable category / suit = Hearts.
 - Card = 8 of Hearts.
 
+**<p align="center">So the cards hidden in the sentence is:</p>**
+
 <p align="center">
 <img width="100" src="https://github.com/RonniKahalani/CardMemoryTrainer/blob/main/svg/cards/6_of_clubs.svg">
 <img width="100" src="https://github.com/RonniKahalani/CardMemoryTrainer/blob/main/svg/cards/4_of_spades.svg">
 <img width="100" src="https://github.com/RonniKahalani/CardMemoryTrainer/blob/main/svg/cards/8_of_hearts.svg">
 </p>
-**<p align="center">So the result = (6 of Clubs), (4 of Spades) and (8 of Hearts)</p>**
+
+**<p align="center">6 of Clubs, 4 of Spades and 8 of Hearts</p>**
 
 # Memory Palace Example
 Memory Palace Example
