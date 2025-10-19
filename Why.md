@@ -29,5 +29,5 @@ So I played with the techniques and as a software craftsman I had to make a prot
 
 The first prototype was made in Google Sheets with JavaScript. It worked but was too promitive and restricted.
 
-Then at 2025 I made this first simple web version, which can run standalone in your development environment or a simple web server.
+Then in 2025 I made this first simple web version which can run in your development environment (VS Code / IntelliJ) or on a simple web server.
 
