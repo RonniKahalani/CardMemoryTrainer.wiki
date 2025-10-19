@@ -10,6 +10,7 @@ To optimize the users input interaction in a [Quiz](https://github.com/RonniKaha
 | Next Card | Alt + N |
 | Start Over | Alt + S |
 | New Deck | Alt + D |
-| Quiz Status | Alt - Q |
+| Quiz Status | Alt - Z |
+| Show Quiz | Alt - Q |
 | Show Palace | Alt + L |
 | Show Matrix | Alt + X |
