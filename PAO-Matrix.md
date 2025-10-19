@@ -1,3 +1,4 @@
+You start by memorizing this PAO Matrix which relates a person, an action and an object to every card and groups them into personality pairs (male + female). Only the religious column is single.
 
 If you're "normal", you can master this skill in a few weeks, but you have to be disciplined, persistent and focus on memorizing the PAO Matrix.
 
