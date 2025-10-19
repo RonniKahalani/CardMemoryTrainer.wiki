@@ -1,4 +1,4 @@
-# Welcome to the Card Memory Trainer wiki!
+# Welcome to Card Memory Trainer
 
 <a href="https://www.youtube.com/watch?v=OApSOU7NIAw" target="_blank"><img src="https://github.com/RonniKahalani/CardMemorytrainer/raw/main/img/home/card-memory-trainer.png" alt="Click to view YouTube of Memory Championship"></a>
 <sup>
@@ -10,8 +10,4 @@ randomly shuffled deck of cards, memorize and recall the cards in chronological 
 This web app helps train this memory technique and will expand your capacity to memorize a full deck of cards,
 chronologically.
 
-* [Why?](https://github.com/RonniKahalani/CardMemoryTrainer/wiki/Why)
-* [PAO Matrix](https://github.com/RonniKahalani/CardMemoryTrainer/wiki/PAO-Matrix)
-* [Quiz](https://github.com/RonniKahalani/CardMemoryTrainer/wiki/Quiz)
-* [Memory Palace](https://github.com/RonniKahalani/CardMemoryTrainer/wiki/Memory-Palace)
-
+Check out the other wiki pages in the navigator.
