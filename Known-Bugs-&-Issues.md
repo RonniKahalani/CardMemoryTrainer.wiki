@@ -1,4 +1,4 @@
-Nothing's perfect, and this also applies for this app. Here's a list of known bugs and issues.
+Nothing's perfect and this also applies for this app. Here's a list of known bugs and issues.
 
 # User Interface
 - Not fully responsive yet regarding mobile devices, especially the PAO Matrix.
