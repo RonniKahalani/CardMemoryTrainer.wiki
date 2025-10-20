@@ -14,5 +14,5 @@ Nothing's perfect and this also applies for this app. Here's a list of known bug
 - Needs thorough testing strategy.
 
 # PAO Matrix
-- The current default matrix can be tuned with even more relatable persons and also 
+- The current default matrix can be tuned with even more relatable persons and PAO values.
 - Support for custom matrix configuration alternatives, ex. Pokémon characters or alike.
