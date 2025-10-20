@@ -1,6 +1,6 @@
 Nothing's perfect, and this also applies for this app. Here's a list of known bugs and issues.
 
-# UI - User Interface
+# User Interface
 - Not fully responsive yet regarding mobile devices, especially the PAO Matrix.
 - Currently very simple UI, it might benefit from more visual gamification and progress animations.
 
