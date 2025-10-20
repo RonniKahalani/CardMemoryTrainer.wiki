@@ -1,4 +1,5 @@
-# Links
+# Pages
+
 [Home](https://github.com/RonniKahalani/CardMemoryTrainer/wiki)
 
 [Why](https://github.com/RonniKahalani/CardMemoryTrainer/wiki/Why)
