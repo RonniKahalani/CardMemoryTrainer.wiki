@@ -7,8 +7,8 @@ Build with
 * Bootstrap
 * JSON...
 
-## Running the app
-Use a developer tool like Visual Studio Code / IntelliJ or run it on a simple web server.
+# Running the app
+Use a developer tool like Visual Studio Code / IntelliJ or deploy it on a simple web server.
 
 Configuration data stored in 2 local JSON files:
 * /data/matrix/default.json
