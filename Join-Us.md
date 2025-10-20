@@ -4,4 +4,4 @@ All contributions are by default free work, unless there is a contract defining 
 
 Come join us and have fun creating a valuable memory trainer app that makes people smarter and more cognitive able.
 
-Please send an email to: <a href="mailto:ronni.kahalani@gmail.com">ronni.kahalani@gmail.com</a> if you're interested in having a talk.
+Please send an email to: <a href="mailto:ronni.kahalani@gmail.com">ronni.kahalani@gmail.com</a>, if you're interested in having a talk.
