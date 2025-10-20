@@ -2,7 +2,7 @@ Nothing's perfect and this also applies for this app. Here's a list of known bug
 
 # User Interface
 - Not fully responsive yet regarding mobile devices, especially the PAO Matrix.
-- Currently very simple UI, it might benefit from more visual gamification and progress animations.
+- Currently very simple app UI, which might benefit from more visual gamification and progress animation ideas.
 
 # Frontend
 - Using a UI framework like React or Vue could make the app more component-based.
