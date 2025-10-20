@@ -1,4 +1,4 @@
-This app helps you master memory techniques used by participants in the World Memory Championships & [IAM - International Association of Memory](https://www.iam-memory.org), where they quickly (in less than 13 seconds) browse through a
+This simple web app helps you master memory techniques used by participants in the World Memory Championships & [IAM - International Association of Memory](https://www.iam-memory.org), where they quickly (in less than 13 seconds) browse through a
 randomly shuffled deck of cards, memorize and recall the cards in chronological order.
 
 <a href="https://www.youtube.com/watch?v=OApSOU7NIAw" target="_blank"><img src="https://github.com/RonniKahalani/CardMemorytrainer/raw/main/img/home/card-memory-trainer.png" alt="Click to view YouTube of Memory Championship"></a>
