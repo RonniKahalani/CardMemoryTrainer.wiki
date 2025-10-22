@@ -1,11 +1,11 @@
 The Memory Palace interface helps you train and navigate your memory palace, which holds 52 cards, spread over 17 locations, each holding the next 3 cards, which leaves one last card left, which we can ignore, because we don't need to remember it.
 
-<img style="width:100%" src="https://github.com/RonniKahalani/CardMemoryTrainer/raw/main/img/home/memory-palace.png" alt="Memory Palace">
+<p align="center"><img style="width:100%" src="https://github.com/RonniKahalani/CardMemoryTrainer/raw/main/img/home/memory-palace.png" alt="Memory Palace"></p>
 
-# Structure of a location (Loci)
-Each memory palace location (loci) defines a weird memorable sentence, constructed from its three cards.
+# Structure of a location (loci)
+Each memory palace location defines a weird memorable sentence, constructed from its three cards.
 
-The location sentence is created by combining the different PAO values from its three cards:<br>
+The location sentence is created by combining a different PAO value from each of its three cards:<br>
 
 Example:<br>
 * Person value from card #1 = Lady Gaga
@@ -24,29 +24,29 @@ Imagine you're done going through all the cards and recall the first location se
 **<p align="center">Lady Gaga - karate kicks - child</p>**
 
 
-**First card (Lady Gaga):**
+**Card #1 (Lady Gaga):**
 
 - You recall Lady Gaga as being a controversial personality.
 - A controversial person = matrix columns (5, 6).
 - A female = even number = 6.
 - In the crazy group / suit = Clubs.
-- Card = 6 of Clubs.
+- Card #1 = 6 of Clubs.
 
-**Second card (karate kicks):**
+**Card #2 (karate kicks):**
 
 - You recall movie star character Lara Croft karate kicking an ancient tomb.
 - A movie star = matrix columns (3, 4).
 - A female = even number = 4.
 - In the weird category / suit = Spades.
-- Card = 4 of Spades.
+- Card #2 = 4 of Spades.
 
-**Third card (child):**
+**Card #3 (child):**
 
 - You recall the beauty Pamela Anderson who saves a drowning child.
 - A brain/beauty = matrix columns (7, 8).
 - A female = even number = 8.
 - In the lovable category / suit = Hearts.
-- Card = 8 of Hearts.
+- Card #3 = 8 of Hearts.
 
 **<p align="center">So the cards hidden in this location sentence are:</p>**
 
