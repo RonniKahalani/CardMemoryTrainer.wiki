@@ -9,7 +9,7 @@ But you have to be disciplined, persistent and focus on memorizing the cards PAO
 # Matrix Structure
 There are several different pathways through the matrix.
 
-You allways know if it's a male (odd) or female (even).
+You always know if it's a male (odd) or female (even).
 | Card | Fact |
 |---|---|
 | Odd | Male |
